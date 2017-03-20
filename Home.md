@@ -12,7 +12,7 @@ Open a command window or the git bash in the directory you want the files to be 
 
 ### Thing 2. push the files onto Github
 
-Say you've made some changes that you want to upload onto Github. This is kinda of a multi parter. First you need to add the files you may have added into the project to the stuff you're going to commit to your local repository:
+Keep in mind you need to be in the ```Tower-Defence``` directory to use most Git commands, which isn't the same directory as where you cloned it, it'll be one down. Anyways, say you've made some changes that you want to upload onto Github. This is kinda of a multi parter. First you need to add the files you may have added into the project to the stuff you're going to commit to your local repository:
 
 ```git add .```
 
@@ -24,7 +24,7 @@ Then you'll want to commit the changes to your local copy of the repository
 
 ```git commit -m '<write a message about your commit or don't, I don't care>'```
 
-if you use just ```git commit``` it'll open int in vi(I think?) and you'll have write your message there outside of the ```#``` symbols and then to quit hit ```esc``` and then type ```:wq``` and hit ```return``` which is a pain in the ass.
+If you use just ```git commit``` it'll open int in vi(I think?) and you'll have write your message there outside of the ```#``` symbols and then to quit hit ```esc``` and then type ```:wq``` and hit ```return``` which is a pain in the ass. Keep in mind the message can't be empty.
 
 And once you've committed it to your local repository you'll have to push it onto Github. Since you copied the repository off of Github originally it should know where you want to push it to, so just:
 
@@ -35,9 +35,9 @@ This is pushing straight onto the master copy and is generally regarded as bad p
 
 ### Thing 3. pull
 
-Say you someone else has pushed some new stuff onto the project and you want to work with it. You're going to want to use the command:
+Now say someone else has pushed some new stuff onto the project and you want to work with it. You're going to want to use the command:
 
 ```git pull origin```
 
-Simple as that, but I'm not sure what happens if there's a collision on your end.
+Simple as that, but if there's a collision on your end it will replace it on your end. Again, branches and merging. But also backups.
 
